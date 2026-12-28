@@ -36,6 +36,8 @@ public class SentenceSearch extends MultiLingSearchCommand<SentenceDto> {
 	private PassportSpec passport;
 	
     private boolean hasGlyphs;
+    
+    private String pathsElementId;
 	
 	@Getter
 	@Setter
